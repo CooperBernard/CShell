@@ -1,2 +1,2 @@
 # CShell
-Custom shell written in C for Debian Linux
+Custom shell written in C for Linux
